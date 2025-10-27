@@ -1,0 +1,50 @@
+.chat-header {
+  background: linear-gradient(135deg, #0f766e 0%, #15803d 50%, #ea580c 100%);
+  color: white;
+  padding: 20px 25px;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nn-badge {
+  width: 48px;
+  height: 48px;
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 18px;
+  backdrop-filter: blur(10px);
+  font-family: 'Courier New', monospace;
+}
+
+.header-text h1 {
+  font-size: 24px;
+  margin-bottom: 2px;
+  font-weight: 600;
+}
+
+.subtitle {
+  font-size: 13px;
+  opacity: 0.9;
+  font-weight: 400;
+}
+
+@media (max-width: 768px) {
+  .header-text h1 {
+    font-size: 20px;
+  }
+
+  .nn-badge {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+}

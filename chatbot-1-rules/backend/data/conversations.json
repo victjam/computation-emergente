@@ -1,0 +1,20 @@
+[
+  {
+    "timestamp": "2025-10-27T14:19:41.186063",
+    "user_message": "Hola",
+    "bot_response": "Hola! Estoy aqui para responder tus preguntas.",
+    "matched_rule": "saludo"
+  },
+  {
+    "timestamp": "2025-10-27T14:19:49.901075",
+    "user_message": "que edad tienes?",
+    "bot_response": "Acabo de nacer cada vez que me inicias. Siempre soy nuevo.",
+    "matched_rule": "edad"
+  },
+  {
+    "timestamp": "2025-10-27T14:19:58.377606",
+    "user_message": "cuentame un chiste?",
+    "bot_response": "Hay 10 tipos de personas: las que entienden binario y las que no.",
+    "matched_rule": "chiste"
+  }
+]

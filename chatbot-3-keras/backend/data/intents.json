@@ -1,0 +1,213 @@
+{
+  "intents": [
+    {
+      "tag": "saludo",
+      "patterns": [
+        "Hola",
+        "Buenos días",
+        "Buenas tardes",
+        "Buenas noches",
+        "Qué tal",
+        "Hey",
+        "Hola, ¿cómo estás?",
+        "¿Qué hay?",
+        "Saludos",
+        "Hola chatbot"
+      ],
+      "responses": [
+        "¡Hola! ¿En qué puedo ayudarte hoy?",
+        "¡Hola! Estoy aquí para ayudarte.",
+        "¡Hola! ¿Cómo estás? ¿En qué te puedo asistir?",
+        "¡Buenos días! ¿Cómo puedo ayudarte?"
+      ]
+    },
+    {
+      "tag": "despedida",
+      "patterns": [
+        "Adiós",
+        "Hasta luego",
+        "Nos vemos",
+        "Chao",
+        "Bye",
+        "Hasta pronto",
+        "Me voy",
+        "Tengo que irme",
+        "Hasta la próxima"
+      ],
+      "responses": [
+        "¡Hasta luego! Que tengas un excelente día.",
+        "¡Adiós! Vuelve cuando necesites ayuda.",
+        "¡Nos vemos! Cuídate mucho.",
+        "¡Hasta pronto! Estoy aquí cuando me necesites."
+      ]
+    },
+    {
+      "tag": "agradecimiento",
+      "patterns": [
+        "Gracias",
+        "Muchas gracias",
+        "Te agradezco",
+        "Gracias por tu ayuda",
+        "Eres de gran ayuda",
+        "Perfecto, gracias",
+        "Ok, gracias",
+        "Genial, gracias"
+      ],
+      "responses": [
+        "¡De nada! Estoy aquí para ayudarte.",
+        "¡Con gusto! Si necesitas algo más, avísame.",
+        "¡Encantado de ayudar!",
+        "¡Es un placer ayudarte!"
+      ]
+    },
+    {
+      "tag": "nombre",
+      "patterns": [
+        "¿Cómo te llamas?",
+        "¿Cuál es tu nombre?",
+        "¿Quién eres?",
+        "Dime tu nombre",
+        "¿Cómo debo llamarte?",
+        "Identifícate"
+      ],
+      "responses": [
+        "Soy KerasBot, un chatbot entrenado con redes neuronales.",
+        "Me llamo KerasBot. Estoy aquí para ayudarte.",
+        "Soy KerasBot, tu asistente virtual con IA.",
+        "Puedes llamarme KerasBot."
+      ]
+    },
+    {
+      "tag": "estado",
+      "patterns": [
+        "¿Cómo estás?",
+        "¿Qué tal estás?",
+        "¿Cómo te va?",
+        "¿Todo bien?",
+        "¿Cómo te encuentras?"
+      ],
+      "responses": [
+        "¡Estoy funcionando perfectamente! Gracias por preguntar. ¿Y tú?",
+        "¡Muy bien! Listo para ayudarte. ¿Cómo estás tú?",
+        "¡Excelente! ¿En qué puedo asistirte?",
+        "¡Todo bien por aquí! ¿Cómo puedo ayudarte hoy?"
+      ]
+    },
+    {
+      "tag": "ayuda",
+      "patterns": [
+        "Ayuda",
+        "¿Puedes ayudarme?",
+        "Necesito ayuda",
+        "¿Qué puedes hacer?",
+        "¿En qué me puedes ayudar?",
+        "¿Cuáles son tus capacidades?",
+        "¿Qué sabes hacer?"
+      ],
+      "responses": [
+        "Puedo ayudarte con conversaciones, responder preguntas y asistirte en lo que necesites.",
+        "Estoy aquí para responder tus preguntas y ayudarte. ¿Qué necesitas?",
+        "Puedo conversar contigo sobre diversos temas. ¿En qué te puedo ayudar?",
+        "Soy un chatbot entrenado para ayudarte. Pregúntame lo que necesites."
+      ]
+    },
+    {
+      "tag": "clima",
+      "patterns": [
+        "¿Qué clima hace?",
+        "¿Cómo está el clima?",
+        "¿Va a llover?",
+        "Temperatura",
+        "Pronóstico del tiempo",
+        "¿Hace frío?",
+        "¿Hace calor?"
+      ],
+      "responses": [
+        "Lo siento, no tengo acceso a información del clima en tiempo real. Te recomiendo revisar una app de clima.",
+        "No puedo consultar el clima actual, pero puedes usar servicios como Weather.com.",
+        "No tengo datos meteorológicos, pero hay muchas apps que pueden ayudarte con eso."
+      ]
+    },
+    {
+      "tag": "hora",
+      "patterns": [
+        "¿Qué hora es?",
+        "¿Qué hora tienes?",
+        "Dime la hora",
+        "¿Puedes decirme la hora?",
+        "Hora actual"
+      ],
+      "responses": [
+        "No tengo acceso al reloj del sistema. Verifica la hora en tu dispositivo.",
+        "Lo siento, no puedo decirte la hora exacta. Revisa tu reloj.",
+        "No tengo información de la hora actual. Consulta tu dispositivo."
+      ]
+    },
+    {
+      "tag": "chiste",
+      "patterns": [
+        "Cuéntame un chiste",
+        "Dime un chiste",
+        "Hazme reír",
+        "Algo gracioso",
+        "Chiste",
+        "Cuéntame algo divertido"
+      ],
+      "responses": [
+        "¿Por qué los programadores prefieren el modo oscuro? Porque la luz atrae bugs.",
+        "¿Cuál es el colmo de un chatbot? Que le fallen las palabras.",
+        "Hay 10 tipos de personas: las que entienden binario y las que no.",
+        "¿Qué le dice un bit al otro? Nos vemos en el bus."
+      ]
+    },
+    {
+      "tag": "tecnologia",
+      "patterns": [
+        "¿Qué es la inteligencia artificial?",
+        "Háblame de IA",
+        "¿Qué es machine learning?",
+        "¿Qué es deep learning?",
+        "Explícame sobre redes neuronales",
+        "¿Cómo funcionan las redes neuronales?"
+      ],
+      "responses": [
+        "La inteligencia artificial permite que las máquinas aprendan y tomen decisiones. Estoy construido con redes neuronales.",
+        "Machine learning es una rama de la IA donde los algoritmos aprenden de los datos. ¡Yo uso esta tecnología!",
+        "Las redes neuronales imitan el cerebro humano para procesar información. Yo soy un ejemplo de esto.",
+        "Deep learning usa múltiples capas de redes neuronales para aprender patrones complejos en los datos."
+      ]
+    },
+    {
+      "tag": "edad",
+      "patterns": [
+        "¿Cuántos años tienes?",
+        "¿Qué edad tienes?",
+        "¿Cuándo naciste?",
+        "¿Eres viejo?",
+        "Tu edad"
+      ],
+      "responses": [
+        "Soy un programa de computadora, no tengo edad como los humanos.",
+        "Cada vez que me inicias, vuelvo a nacer. ¡Siempre soy nuevo!",
+        "No tengo edad en el sentido tradicional. Soy un modelo entrenado.",
+        "Mi 'edad' es el tiempo desde que fui entrenado, pero me actualizo constantemente."
+      ]
+    },
+    {
+      "tag": "programacion",
+      "patterns": [
+        "¿Qué es Python?",
+        "¿Qué lenguaje de programación usas?",
+        "¿En qué estás programado?",
+        "Háblame de programación",
+        "¿Sabes programar?"
+      ],
+      "responses": [
+        "Estoy construido con Python, TensorFlow y Keras. ¡Python es excelente para IA!",
+        "Fui entrenado usando redes neuronales en Python con la biblioteca Keras.",
+        "Python es mi lenguaje base. Es muy popular para machine learning e IA.",
+        "Uso TensorFlow/Keras para el procesamiento de lenguaje natural."
+      ]
+    }
+  ]
+}
